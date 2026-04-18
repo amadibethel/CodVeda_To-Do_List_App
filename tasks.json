@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Finish Python assignment",
+        "completed": false
+    },
+    {
+        "title": "Read chapter 3",
+        "completed": true
+    },
+    {
+        "title": "Complete Project",
+        "completed": false
+    },
+    {
+        "title": "Complete assignment",
+        "completed": false
+    },
+    {
+        "title": "Read a book",
+        "completed": false
+    }
+]

@@ -1,0 +1,29 @@
+
+---
+
+# 🚫 `.gitignore`
+
+```gitignore
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JSON data file (optional)
+# Uncomment if you don't want to track tasks
+# tasks.json
